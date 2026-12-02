@@ -1,0 +1,2 @@
+//# allFunctionsCalledOnLoad
+import{F as e,m as t}from"#entry";import"./CNnrZPBy.js";import"./C9J-ZCzh.js";var n=e({__name:`editor`,async setup(e){throw t({statusCode:404,statusMessage:`Not found`,fatal:!0})}});export{n as default};
