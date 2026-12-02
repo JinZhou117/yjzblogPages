@@ -1,0 +1,2 @@
+//# allFunctionsCalledOnLoad
+import{I as e,f as t,ot as n}from"#entry";var r=e({__name:`index`,async setup(e){let r,i;return[r,i]=n(()=>t(`/reviews`,{redirectCode:302,replace:!0})),await r,i(),()=>{}}});export{r as default};
